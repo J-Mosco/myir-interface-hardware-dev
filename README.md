@@ -8,7 +8,7 @@ Powers the [open source robot controller](https://github.com/ExcessiveOverkill/c
 
 | | |
 |---|---|
-| Status | Routed. This version has not been built yet |
+| Status | **Do not order yet.** The schematic is under review and is newer than the board file. The board needs *Update PCB from Schematic* and some new routing |
 | Size | 81.4 × 100 mm, 4 layers |
 | Parts | 110, $14.72 so far (1 has no price yet) |
 
@@ -18,7 +18,7 @@ Powers the [open source robot controller](https://github.com/ExcessiveOverkill/c
 - `kicad/`: the design. Open `Modular MiYR interface.kicad_pro` in KiCad 10.
 - `board.json`: the text in the 3D view
 
-**[outputs](outputs)**: what comes out
+**[outputs](outputs)**: what comes out. These files are older than the schematic and will be rebuilt when it is finished.
 - `gerbers.zip`: for a PCB factory
 - `bom.csv`: parts list. 1 part has no order number yet.
 - `assembly/`: for having a factory solder the parts on

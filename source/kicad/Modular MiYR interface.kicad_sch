@@ -12959,6 +12959,653 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "board_parts:LMR51625"
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "U"
+					(at -7.62 6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Value" "LMR51625"
+					(at 0 6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+					(at 1.27 -8.89 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
+					(at -7.62 8.89 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "switching buck converter power-supply voltage regulator emi spread spectrum"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "SOT?23*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "LMR51625_0_1"
+					(rectangle
+						(start -7.62 5.08)
+						(end 7.62 -5.08)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+				)
+				(symbol "LMR51625_1_1"
+					(pin power_in line
+						(at 0 -7.62 90)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_out line
+						(at 10.16 0 180)
+						(length 2.54)
+						(name "SW"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin power_in line
+						(at -10.16 2.54 0)
+						(length 2.54)
+						(name "VIN"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "3"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at 10.16 -2.54 180)
+						(length 2.54)
+						(name "FB"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin input line
+						(at -10.16 -2.54 0)
+						(length 2.54)
+						(name "EN"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 10.16 2.54 180)
+						(length 2.54)
+						(name "CB"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "board_parts:TVS_FlatClamp_WSON6"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TVS_FlatClamp_WSON6"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tvs3300.pdf"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Flat-clamp surge protection, TVS2700 or TVS3300, WSON-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*WSON*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TVS_FlatClamp_WSON6_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "board_parts:SN74AHCT1G125"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -10.16 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SN74AHCT1G125"
+				(at 2.54 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Buffer, 5V supply, TTL-level input"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SN74AHCT1G125_0_1"
+				(polyline
+					(pts
+						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SN74AHCT1G125_1_1"
+				(pin input inverted
+					(at 0 10.16 270)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 0 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 26.67 166.37)
@@ -17238,16 +17885,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 295.91) (xy 54.61 313.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45fe9948-1119-4370-bb11-3a6cc41a9edc")
-	)
-	(wire
-		(pts
 			(xy 101.6 372.11) (xy 101.6 368.3)
 		)
 		(stroke
@@ -17905,16 +18542,6 @@
 			(type default)
 		)
 		(uuid "57a2fef1-d30c-4323-81f4-fce532f303c5")
-	)
-	(wire
-		(pts
-			(xy 67.31 231.14) (xy 67.31 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "593235ff-2cfa-462b-8fca-016cf638c941")
 	)
 	(wire
 		(pts
@@ -22908,16 +23535,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 359.41) (xy 54.61 377.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f97c76f8-e301-4482-a4fb-a304bb9294e3")
-	)
-	(wire
-		(pts
 			(xy 105.41 240.03) (xy 104.14 240.03)
 		)
 		(stroke
@@ -23366,7 +23983,7 @@
 		)
 		(uuid "931452f0-ef70-46c4-97c4-aa9e8e8217e9")
 	)
-	(label "LED_FRONT_PANEL_DATA"
+	(label "LED_FRONT_PANEL_DATA_5V"
 		(at 288.29 133.35 0)
 		(effects
 			(font
@@ -31631,7 +32248,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "31.6k"
 			(at 116.84 380.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31697,7 +32314,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-07100KL"
+		(property "Part Number" "RC0402FR-0731K6L"
 			(at 119.38 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -31708,7 +32325,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0012"
 			(at 119.38 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -31719,7 +32336,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C276265"
 			(at 119.38 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -31984,7 +32601,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "13.3k"
+		(property "Value" "10.2k"
 			(at 129.54 260.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32050,7 +32667,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RC0402FR-0710K2L"
 			(at 132.08 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -32061,7 +32678,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0018"
 			(at 132.08 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -32072,7 +32689,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C138069"
 			(at 132.08 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -33256,7 +33873,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "1e623f41-5e0f-4bc9-94d5-4e66b2d74a02")
 		(property "Reference" "C15"
 			(at 103.505 315.341 0)
@@ -38313,7 +38930,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 312.928 299.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38379,7 +38996,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -38390,7 +39007,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -38401,7 +39018,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -38449,7 +39066,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 36.068 313.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38515,7 +39132,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -38526,7 +39143,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -38537,7 +39154,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -38743,7 +39360,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "13.3k"
+		(property "Value" "10.2k"
 			(at 116.84 325.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38809,7 +39426,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0713K3L"
+		(property "Part Number" "RC0402FR-0710K2L"
 			(at 119.38 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -38820,7 +39437,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0018"
 			(at 119.38 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -38831,7 +39448,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C274352"
+		(property "LCSC#" "C138069"
 			(at 119.38 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -38879,7 +39496,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 36.068 377.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38945,7 +39562,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -38956,7 +39573,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -38967,7 +39584,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -40981,8 +41598,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TVS2700DRV")
-		(at 72.39 194.31 0)
+		(lib_id "board_parts:TVS_FlatClamp_WSON6")
+		(at 72.39 194.31 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40992,7 +41609,7 @@
 		(dnp no)
 		(uuid "6be80194-7f20-4671-959e-073c5d2a9323")
 		(property "Reference" "D56"
-			(at 74.93 193.04 0)
+			(at 74.93 193.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41003,7 +41620,7 @@
 			)
 		)
 		(property "Value" "TVS2700"
-			(at 74.93 195.58 0)
+			(at 74.93 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41090,26 +41707,26 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "c85b67ef-f446-440f-8722-00046a98ce0e")
-		)
-		(pin "2"
-			(uuid "9b12d190-ab72-4eea-8986-eb2bc4b674bb")
-		)
-		(pin "3"
-			(uuid "2554ec76-0035-446d-bf4d-b636b850fd71")
-		)
 		(pin "4"
-			(uuid "ab0729e4-59e4-45d3-802f-fbcf18c2ff69")
+			(uuid "5eb7ec3e-539c-4455-acef-bd0bb3ef1133")
 		)
 		(pin "5"
-			(uuid "a9c5adff-2c8f-4af0-a322-379f57adb5d0")
+			(uuid "0d6c3e5e-b2cd-46e7-a47f-560390c76f37")
 		)
 		(pin "6"
-			(uuid "d5e977cb-87a7-4c40-8af6-743f1eb8079a")
+			(uuid "9ad642cc-0e5f-46fa-8d26-6b8ddfaaf2fc")
+		)
+		(pin "1"
+			(uuid "b0cec163-1e93-47ac-a557-fc4a450992e9")
+		)
+		(pin "2"
+			(uuid "181c8e7c-e486-4b50-af6f-3245ba1b91f3")
+		)
+		(pin "3"
+			(uuid "97e54d87-4406-456b-b431-fa7366a040ef")
 		)
 		(pin "7"
-			(uuid "5fb5bc67-7ac6-49d8-a2af-37fdffc4b576")
+			(uuid "8bcfa516-1a03-4104-9520-4c9171508fbe")
 		)
 		(instances
 			(project "Modular MiYR interface"
@@ -41278,7 +41895,7 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
+		(property "Value" "4.7uH"
 			(at 123.19 237.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41288,7 +41905,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CY54_INDUCTOR"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0530"
 			(at 123.19 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -41321,7 +41938,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C2929432"
+		(property "LCSC#" "C177246"
 			(at 123.19 240.03 90)
 			(hide yes)
 			(show_name no)
@@ -41343,7 +41960,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
 			(at 123.19 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -41354,7 +41971,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CY54-15UH"
+		(property "Part Number" "FXL0530-4R7-M"
 			(at 123.19 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -41365,7 +41982,7 @@
 				)
 			)
 		)
-		(property "cost" "0.05"
+		(property "cost" "0.1246"
 			(at 123.19 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -41888,7 +42505,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "72dbac27-390b-4c31-8837-43d4b000f538")
 		(property "Reference" "C6"
 			(at 116.205 250.571 0)
@@ -44349,7 +44966,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "53.6k"
 			(at 129.54 252.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44415,7 +45032,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-07100KL"
+		(property "Part Number" "RC0402FR-0753K6L"
 			(at 132.08 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -44426,7 +45043,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0041"
 			(at 132.08 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -44437,7 +45054,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C273330"
 			(at 132.08 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -44786,7 +45403,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "53.6k"
 			(at 116.84 317.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44852,7 +45469,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-07100KL"
+		(property "Part Number" "RC0402FR-0753K6L"
 			(at 119.38 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -44863,7 +45480,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0041"
 			(at 119.38 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -44874,7 +45491,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C60491"
+		(property "LCSC#" "C273330"
 			(at 119.38 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -46190,7 +46807,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54202DDC")
+		(lib_id "board_parts:LMR51625")
 		(at 78.74 372.11 0)
 		(unit 1)
 		(body_style 1)
@@ -46211,7 +46828,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS54202DDC"
+		(property "Value" "LMR51625"
 			(at 78.74 364.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46233,7 +46850,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
 			(at 71.12 363.22 0)
 			(hide yes)
 			(show_name no)
@@ -46244,7 +46861,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
 			(at 78.74 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -46255,7 +46872,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C191884"
+		(property "LCSC#" "C44991044"
 			(at 78.74 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -46288,7 +46905,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TPS54202DDCR"
+		(property "Part Number" "LMR51625YDDCR"
 			(at 78.74 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -46299,7 +46916,7 @@
 				)
 			)
 		)
-		(property "cost" "0.10"
+		(property "cost" "1.3851"
 			(at 78.74 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -46309,24 +46926,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "9a4c2ab3-3bf4-4869-81de-12f772749c7f")
-		)
-		(pin "4"
-			(uuid "72d051f4-589e-4aa7-8e49-b3073b4f563c")
 		)
 		(pin "1"
-			(uuid "7aec4d97-4aa5-43c1-9093-ac8c6f9731aa")
+			(uuid "5709a7cb-757b-4328-8081-1afaf7595bf1")
 		)
-		(pin "6"
-			(uuid "ded1af3c-18cd-4bca-9379-035ac897db4e")
+		(pin "2"
+			(uuid "182461ec-e06b-446a-8f43-f67f3fb93956")
 		)
 		(pin "3"
-			(uuid "a55a6338-bea9-4981-bbe6-d4bdb4e454ba")
+			(uuid "77dbd53e-a2ae-40c8-b472-43a0c2281336")
+		)
+		(pin "4"
+			(uuid "eb6635ce-975b-4f25-b231-aec83875a5f5")
 		)
 		(pin "5"
-			(uuid "c8f75c45-a648-4e7a-be4e-b3b11084a7eb")
+			(uuid "92154aa8-5f77-4be5-976d-6e945db19011")
+		)
+		(pin "6"
+			(uuid "be0f9383-25e5-4b10-88ee-2e5b88a10fee")
 		)
 		(instances
 			(project "Modular MiYR interface"
@@ -47004,7 +47621,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 48.768 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47070,7 +47687,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -47081,7 +47698,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -47092,7 +47709,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -47570,7 +48187,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54202DDC")
+		(lib_id "board_parts:LMR51625")
 		(at 78.74 308.61 0)
 		(unit 1)
 		(body_style 1)
@@ -47591,7 +48208,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS54202DDC"
+		(property "Value" "LMR51625"
 			(at 78.74 300.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47613,7 +48230,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
 			(at 71.12 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -47624,7 +48241,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
 			(at 78.74 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -47635,7 +48252,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C191884"
+		(property "LCSC#" "C44991044"
 			(at 78.74 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -47668,7 +48285,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TPS54202DDCR"
+		(property "Part Number" "LMR51625YDDCR"
 			(at 78.74 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -47679,7 +48296,7 @@
 				)
 			)
 		)
-		(property "cost" "0.10"
+		(property "cost" "1.3851"
 			(at 78.74 308.61 0)
 			(hide yes)
 			(show_name no)
@@ -47689,24 +48306,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "6135d226-8f1a-46e6-a513-624a988d56dd")
-		)
-		(pin "4"
-			(uuid "c03ba71c-593d-460e-ac11-6cbd7e8348ec")
 		)
 		(pin "1"
-			(uuid "01cb285a-aec6-4670-bc4b-09e494d668bf")
+			(uuid "3011c946-5fba-4c08-9432-35b7b4a2d26c")
 		)
-		(pin "6"
-			(uuid "becfa85d-6fad-4d27-bc77-52048978ce4a")
+		(pin "2"
+			(uuid "17355cde-1887-4c7a-a4d2-ae8a81a197e3")
 		)
 		(pin "3"
-			(uuid "2db26626-9fa0-4ccf-ab04-c7b6c6faaea8")
+			(uuid "58cfa328-92d0-4211-aaf6-7d75b8079f90")
+		)
+		(pin "4"
+			(uuid "729571a0-8ae8-4eb9-9a02-0d6593812a40")
 		)
 		(pin "5"
-			(uuid "9821b398-e0fd-4a05-b00b-f4abac4cea9f")
+			(uuid "c1c82840-5af4-409c-9cda-c70d5c8632a9")
+		)
+		(pin "6"
+			(uuid "d94d0eb1-6f9b-4266-87cb-946beeffcb03")
 		)
 		(instances
 			(project "Modular MiYR interface"
@@ -47740,7 +48357,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uf"
+		(property "Value" "10uf"
 			(at 114.3 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47806,7 +48423,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A226KAHNNNE"
+		(property "Part Number" "CL31A106KBHNNNE"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -47817,7 +48434,7 @@
 				)
 			)
 		)
-		(property "cost" "0.04"
+		(property "cost" "0.0719"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -47828,7 +48445,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C12891"
+		(property "LCSC#" "C13585"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -48089,7 +48706,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54202DDC")
+		(lib_id "board_parts:LMR51625")
 		(at 91.44 243.84 0)
 		(unit 1)
 		(body_style 1)
@@ -48110,7 +48727,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS54202DDC"
+		(property "Value" "LMR51625"
 			(at 91.44 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48132,7 +48749,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf"
 			(at 83.82 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -48143,7 +48760,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "60V, 2.5A synchronous buck converter, 1.1MHz, SOT-23-6"
 			(at 91.44 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -48154,7 +48771,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C191884"
+		(property "LCSC#" "C44991044"
 			(at 91.44 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -48187,7 +48804,7 @@
 				)
 			)
 		)
-		(property "Part Number" "TPS54202DDCR"
+		(property "Part Number" "LMR51625YDDCR"
 			(at 91.44 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -48198,7 +48815,7 @@
 				)
 			)
 		)
-		(property "cost" "0.10"
+		(property "cost" "1.3851"
 			(at 91.44 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -48208,24 +48825,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "c792a0de-2355-4a3c-9b37-6408166a5480")
-		)
-		(pin "4"
-			(uuid "42c3422f-2e4e-4465-bad5-6dcf436f7af7")
 		)
 		(pin "1"
-			(uuid "f3a8ce34-685e-4be2-8737-3bcd3b1b0104")
+			(uuid "b0b2de5c-08c2-4a28-ba30-a93829934655")
 		)
-		(pin "6"
-			(uuid "9e6a26b9-cf15-4460-b0e1-79da50bd12fa")
+		(pin "2"
+			(uuid "dfac03ad-21c3-44ba-a697-9f298e47739b")
 		)
 		(pin "3"
-			(uuid "59f9557b-25f8-48d2-bd53-29d313131772")
+			(uuid "f72202c1-eea0-4a3e-93ce-7b9b33ae33bc")
+		)
+		(pin "4"
+			(uuid "d284c95d-7d77-44d1-bcd1-15642665edfd")
 		)
 		(pin "5"
-			(uuid "36f33327-e3f9-4a98-bab5-06756166e9b4")
+			(uuid "c3e972a5-a549-4dec-95aa-e3bb3348fe60")
+		)
+		(pin "6"
+			(uuid "9323201c-ec56-44d2-b3f0-27969fd43985")
 		)
 		(instances
 			(project "Modular MiYR interface"
@@ -49243,7 +49860,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c28cc6f1-4ee8-4039-a0fc-8c3200f06aa2")
 		(property "Reference" "C16"
 			(at 103.505 378.841 0)
@@ -49528,7 +50145,7 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
+		(property "Value" "4.7uH"
 			(at 110.49 302.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49538,7 +50155,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CY54_INDUCTOR"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0530"
 			(at 110.49 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -49571,7 +50188,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C2929432"
+		(property "LCSC#" "C177246"
 			(at 110.49 304.8 90)
 			(hide yes)
 			(show_name no)
@@ -49593,7 +50210,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
 			(at 110.49 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -49604,7 +50221,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CY54-15UH"
+		(property "Part Number" "FXL0530-4R7-M"
 			(at 110.49 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -49615,7 +50232,7 @@
 				)
 			)
 		)
-		(property "cost" "0.05"
+		(property "cost" "0.1246"
 			(at 110.49 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -51769,7 +52386,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22.1k"
+		(property "Value" "10.2k"
 			(at 116.84 388.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51835,7 +52452,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0722K1L"
+		(property "Part Number" "RC0402FR-0710K2L"
 			(at 119.38 387.35 0)
 			(hide yes)
 			(show_name no)
@@ -51846,7 +52463,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0008"
+		(property "cost" "0.0018"
 			(at 119.38 387.35 0)
 			(hide yes)
 			(show_name no)
@@ -51857,7 +52474,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C163478"
+		(property "LCSC#" "C138069"
 			(at 119.38 387.35 0)
 			(hide yes)
 			(show_name no)
@@ -52519,7 +53136,7 @@
 				)
 			)
 		)
-		(property "Value" "15uH"
+		(property "Value" "4.7uH"
 			(at 110.49 365.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52529,7 +53146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CY54_INDUCTOR"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FXL0530"
 			(at 110.49 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -52562,7 +53179,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C2929432"
+		(property "LCSC#" "C177246"
 			(at 110.49 368.3 90)
 			(hide yes)
 			(show_name no)
@@ -52584,7 +53201,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
 			(at 110.49 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -52595,7 +53212,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CY54-15UH"
+		(property "Part Number" "FXL0530-4R7-M"
 			(at 110.49 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -52606,7 +53223,7 @@
 				)
 			)
 		)
-		(property "cost" "0.05"
+		(property "cost" "0.1246"
 			(at 110.49 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -53606,6 +54223,1340 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 67.31 238.76) (xy 67.31 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c8f7f4d-b2aa-4167-906a-4631f020a55a")
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 67.31 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9ec4b35-6ccb-4bfa-b395-0e1ac0c62016")
+		(property "Reference" "R48"
+			(at 64.77 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 64.77 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0402FR-0710KL"
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 67.31 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a1ef3998-db91-4309-a9f8-650ec77dcd1e")
+		)
+		(pin "1"
+			(uuid "37ebb3a8-8c4d-46ee-a6b1-f013e5da7d54")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 303.53) (xy 54.61 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5753b8-36a0-4a00-adbd-3dc69a915848")
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 54.61 299.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2c1ad66b-1de7-483e-99db-83691b53b1f3")
+		(property "Reference" "R49"
+			(at 52.07 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 52.07 300.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0402FR-0710KL"
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 54.61 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7082ab66-7804-4270-8d51-14cc6a3b8519")
+		)
+		(pin "1"
+			(uuid "5b5df1b7-2026-4f41-9d8e-3ccb5ce4f3cd")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 367.03) (xy 54.61 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eedad972-77c1-4a07-9752-d264b86d23b7")
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 54.61 363.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01e50822-485b-4a00-99de-68bf1d2ff590")
+		(property "Reference" "R50"
+			(at 52.07 361.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 52.07 364.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0402FR-0710KL"
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0009"
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C60490"
+			(at 54.61 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "44527351-2580-45c8-b29a-280a7254255b")
+		)
+		(pin "1"
+			(uuid "c8b944e3-4991-4fda-9cae-12b25e26762b")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 72.39 186.69) (xy 72.39 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f446fb34-5104-4064-b2f1-abb963a363d4")
+	)
+	(wire
+		(pts
+			(xy 72.39 198.12) (xy 72.39 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c412816-b48e-4710-b142-4d51900f49f9")
+	)
+	(symbol
+		(lib_id "board_parts:SN74AHCT1G125")
+		(at 363.22 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9e59238-8378-4ca4-96ea-37030a4ca22a")
+		(property "Reference" "U10"
+			(at 375.92 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74AHCT1G125"
+			(at 375.92 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Buffer, 5V supply, TTL-level input"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C7484"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "SN74AHCT1G125DBVR"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.1007"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ca3b7d6-b00e-442d-9359-29b647039f65")
+		)
+		(pin "2"
+			(uuid "2e215ead-c112-4378-8788-4ea4e9a91e17")
+		)
+		(pin "3"
+			(uuid "916e3092-2480-4636-b332-f94f8f896301")
+		)
+		(pin "4"
+			(uuid "68b12509-0f85-405b-a1b1-4f81109cc658")
+		)
+		(pin "5"
+			(uuid "2de771db-e03f-4ff0-9379-fd943d34bf73")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 332.74 125.73) (xy 347.98 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "921df764-c0e1-4f2f-abe1-24bfe51db77c")
+	)
+	(label "LED_FRONT_PANEL_DATA"
+		(at 332.74 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4fa789e9-a234-4492-81dc-9d4cb9955197")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 358.14 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b73383a1-7c6c-44a1-82fa-4ff4d2965056")
+		(property "Reference" "#PWR0084"
+			(at 358.14 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 358.14 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 358.14 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 358.14 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bab7941-218f-457b-b533-2e9f48990c68")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR0084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 363.22 115.57) (xy 369.57 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e07a7ec4-c64b-4aa7-b36d-f4ac9ac277cb")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 369.57 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c20ed442-c648-421c-bbfd-436f3ac33535")
+		(property "Reference" "#PWR0085"
+			(at 369.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 369.57 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 369.57 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 369.57 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e049472e-589a-49d0-8bff-bbb5a21497af")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR0085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 358.14 115.57) (xy 358.14 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a9c8d52-5481-4e44-8a89-9673422bd8e7")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 358.14 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aafcf6ef-3890-4a4d-84a6-527867906ea2")
+		(property "Reference" "#PWR0086"
+			(at 358.14 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_ZYNQ"
+			(at 358.14 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 358.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 358.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f81688fb-7053-4168-8ca0-ea0c27aec728")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR0086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 381 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f81cb41-3287-46cc-8bd4-db7a4b57ae07")
+		(property "Reference" "#PWR0087"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_ZYNQ"
+			(at 381 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 381 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 381 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5d46e31-78bc-4454-b4cb-cddfaa17b71d")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR0087")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 381 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "912abc06-99a1-4d46-8088-57f4c262b8fb")
+		(property "Reference" "C44"
+			(at 383.54 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ".1uf"
+			(at 383.54 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CC0402KRX5R9BB104"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105882"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0043"
+			(at 381 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a80a524-4e65-4864-98dd-6ca82c1c2dd0")
+		)
+		(pin "2"
+			(uuid "7fe5b66d-aedd-45c1-81ce-79387140da6f")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "C44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 381 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25c7a310-75c8-42d3-9511-95a49ed1cf0c")
+		(property "Reference" "#PWR0088"
+			(at 381 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 381 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 381 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 381 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7149dee3-5c0e-465a-a2ec-84deee4d1cb5")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR0088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 382.27 125.73 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54a4139d-43ff-4dc1-a751-ea3fa49413ec")
+		(property "Reference" "R51"
+			(at 382.27 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 382.27 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Generic Allowed?" "yes"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0402FR-07330RL"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0025"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C105875"
+			(at 382.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "77119059-2df1-4e31-97af-506d5422597a")
+		)
+		(pin "1"
+			(uuid "adb5b231-4f78-442c-8816-8e90013ff867")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 375.92 125.73) (xy 378.46 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f7003e3-ea42-41ea-b447-5459dbc9bd9c")
+	)
+	(wire
+		(pts
+			(xy 386.08 125.73) (xy 388.62 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6942296-0fdf-4c39-aa68-f6f42cfd6067")
+	)
+	(label "LED_FRONT_PANEL_DATA_5V"
+		(at 388.62 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8eef346-f4a6-4eec-9bd6-91140dd4bb44")
+	)
+	(text_box "J8: front panel LED board, WS2812 LEDs.\n1 = +5V, 2 and 3 = GND, 4 = data (5V level, 800kHz).\nUp to 60mA per LED at full white."
+		(exclude_from_sim no)
+		(at 252.73 146.05 0)
+		(size 68.58 7.62)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f1639e8c-6a23-4982-8961-750acec84238")
 	)
 	(sheet_instances
 		(path "/"
