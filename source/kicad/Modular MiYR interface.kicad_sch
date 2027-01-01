@@ -10697,7 +10697,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MCU_ST_STM32C0:STM32C011F4Px"
+		(symbol "MCU_ST_STM32C0:STM32C011F6Px"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -10714,7 +10714,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "STM32C011F4Px"
+			(property "Value" "STM32C011F6Px"
 				(at 2.54 21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10737,7 +10737,7 @@
 					(justify right)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32c011f4.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32c011f6.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10748,7 +10748,7 @@
 					)
 				)
 			)
-			(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 16KB flash, 6KB RAM, 48 MHz, 2.0-3.6V, 18 GPIO, TSSOP20"
+			(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 6KB RAM, 48 MHz, 2.0-3.6V, 18 GPIO, TSSOP20"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10781,7 +10781,7 @@
 					)
 				)
 			)
-			(symbol "STM32C011F4Px_0_1"
+			(symbol "STM32C011F6Px_0_1"
 				(rectangle
 					(start -15.24 -20.32)
 					(end 15.24 20.32)
@@ -10794,7 +10794,7 @@
 					)
 				)
 			)
-			(symbol "STM32C011F4Px_1_1"
+			(symbol "STM32C011F6Px_1_1"
 				(pin bidirectional line
 					(at -17.78 0 0)
 					(length 2.54)
@@ -13606,6 +13606,16 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "board_parts:BOM_Accessory"
+  (pin_names (offset 0)) (exclude_from_sim yes) (in_bom yes) (on_board no)
+  (property "Reference" "W" (at 0 0 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "BOM_Accessory" (at 5.08 0 0) (effects (font (size 1.27 1.27)) (justify left)))
+  (property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "Description" "Off-board accessory for the parts list" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (symbol "BOM_Accessory_0_1" (rectangle (start -3.81 1.65) (end 3.81 -1.65) (stroke (width 0.2) (type default)) (fill (type background))))
+  (embedded_fonts no)
+ )
 	)
 	(rectangle
 		(start 26.67 166.37)
@@ -15432,10 +15442,6 @@
 		(uuid "28f80c20-6616-4309-84de-468a3b62325d")
 	)
 	(no_connect
-		(at 163.83 49.53)
-		(uuid "3e8e8ae8-3689-4a7a-893d-586990e17e68")
-	)
-	(no_connect
 		(at 163.83 110.49)
 		(uuid "4e56e529-3413-472a-9e7d-ebb1c1e35992")
 	)
@@ -15458,10 +15464,6 @@
 	(no_connect
 		(at 163.83 52.07)
 		(uuid "7ca30560-0be6-48b7-b7da-b26e8d4b0f07")
-	)
-	(no_connect
-		(at 163.83 46.99)
-		(uuid "7e00ac86-c4ea-42af-8efb-52e91b005b94")
 	)
 	(no_connect
 		(at 87.63 54.61)
@@ -23015,7 +23017,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 46.99) (xy 162.56 46.99)
+			(xy 158.75 46.99) (xy 163.83 46.99)
 		)
 		(stroke
 			(width 0)
@@ -32112,7 +32114,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "Red"
 			(at 413.0675 295.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32133,7 +32135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8b84af6e65674f776ac713f2807c626a.pdf?productCode=C965799"
 			(at 411.48 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -32144,7 +32146,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "Red indicator, 0603"
 			(at 411.48 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -32177,7 +32179,7 @@
 				)
 			)
 		)
-		(property "Part Number" "XL-1608UBC-04"
+		(property "Part Number" "XL-1608SURC-06"
 			(at 411.48 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -32188,7 +32190,7 @@
 				)
 			)
 		)
-		(property "cost" "0.004"
+		(property "cost" "0.0036"
 			(at 411.48 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -32199,7 +32201,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C965807"
+		(property "LCSC#" "C965799"
 			(at 411.48 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -32270,7 +32272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3511efb0564cb1711d9237ab09d6e97b.pdf?productCode=C226989"
 			(at 119.38 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -32314,7 +32316,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-0731K6L"
+		(property "Part Number" "AC0402FR-0731K6L"
 			(at 119.38 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -32325,7 +32327,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0012"
+		(property "cost" "0.0031"
 			(at 119.38 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -32336,7 +32338,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C276265"
+		(property "LCSC#" "C226989"
 			(at 119.38 379.73 0)
 			(hide yes)
 			(show_name no)
@@ -35080,6 +35082,24 @@
 				)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 205.74 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA180A2IDBVR"
+			(at 205.74 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "14dae486-fe2b-4121-987c-811494e6ba21")
 		)
@@ -35636,6 +35656,15 @@
 				)
 			)
 		)
+		(property "Cable" "W1 / C2857761 / Signal FFC B, pin 1 to 1 / backplane J4"
+			(at 494.03 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "11"
 			(uuid "69837659-c79b-46fe-b01f-6d912860018e")
 		)
@@ -36172,6 +36201,15 @@
 				)
 			)
 		)
+		(property "Cable" "W3 / C2857761 / Signal FFC B, pin 1 to 1 / backplane J5"
+			(at 494.03 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "11"
 			(uuid "bd5252c6-f11c-4baa-8ff6-8afece2a838f")
 		)
@@ -36447,7 +36485,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "Blue"
 			(at 282.8925 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36468,7 +36506,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/7308af3903789f66a7917440a4fc6f55.pdf?productCode=C7496819"
 			(at 284.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -36479,7 +36517,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "Blue indicator, 0603"
 			(at 284.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -36501,7 +36539,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XINGLIGHT"
+		(property "Manufacturer" "TUOZHAN"
 			(at 284.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -36512,7 +36550,7 @@
 				)
 			)
 		)
-		(property "Part Number" "XL-1608UBC-04"
+		(property "Part Number" "F.0603.00026/P2-0603B1TS2-06T-001"
 			(at 284.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -36523,7 +36561,7 @@
 				)
 			)
 		)
-		(property "cost" "0.004"
+		(property "cost" "0.0044"
 			(at 284.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -36534,7 +36572,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C965807"
+		(property "LCSC#" "C7496819"
 			(at 284.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -37303,7 +37341,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680"
 			(at 402.336 290.322 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37325,7 +37363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137948"
 			(at 403.86 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -37369,7 +37407,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-071KL"
+		(property "Part Number" "RC0402FR-07680RL"
 			(at 403.86 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -37380,7 +37418,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0021"
 			(at 403.86 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -37391,7 +37429,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C106235"
+		(property "LCSC#" "C137948"
 			(at 403.86 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -37577,6 +37615,24 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDSEMIC"
+			(at 334.01 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HT7533-1"
+			(at 334.01 297.18 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38952,7 +39008,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -38985,7 +39041,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -38996,7 +39052,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -39007,7 +39063,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -39018,7 +39074,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 316.23 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -39088,7 +39144,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -39121,7 +39177,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -39132,7 +39188,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -39143,7 +39199,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -39154,7 +39210,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 39.37 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -39518,7 +39574,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -39551,7 +39607,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -39562,7 +39618,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -39573,7 +39629,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -39584,7 +39640,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 39.37 375.92 0)
 			(hide yes)
 			(show_name no)
@@ -39691,6 +39747,24 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 207.01 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA180A2IDBVR"
+			(at 207.01 316.23 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39822,7 +39896,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "Green"
 			(at 413.0675 283.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39843,7 +39917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/dc7bd3b1d727c73cec388ab1fa88699b.pdf?productCode=C7496818"
 			(at 411.48 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -39854,7 +39928,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "Green indicator, 0603"
 			(at 411.48 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -39876,7 +39950,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XINGLIGHT"
+		(property "Manufacturer" "TUOZHAN"
 			(at 411.48 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -39887,7 +39961,7 @@
 				)
 			)
 		)
-		(property "Part Number" "XL-1608UBC-04"
+		(property "Part Number" "F.0603.00025/P2-0603G1TS2-06T-002"
 			(at 411.48 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -39909,7 +39983,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C965807"
+		(property "LCSC#" "C7496818"
 			(at 411.48 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -40975,6 +41049,15 @@
 				)
 			)
 		)
+		(property "Cable" "W2 / C2857761 / Signal FFC B, pin 1 to 1 / backplane J6"
+			(at 548.64 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "11"
 			(uuid "3f2289f5-284d-4dbc-b0f9-f6bcf9b80b15")
 		)
@@ -41293,6 +41376,24 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 187.96 250.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "INA180A2IDBVR"
+			(at 187.96 250.19 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41960,7 +42061,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
+		(property "Manufacturer" "cjiang"
 			(at 123.19 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -43063,7 +43164,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "330"
 			(at 275.336 60.452 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43085,7 +43186,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C105875"
 			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -43129,7 +43230,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-071KL"
+		(property "Part Number" "RC0402FR-07330RL"
 			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -43140,7 +43241,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0009"
 			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -43151,7 +43252,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C106235"
+		(property "LCSC#" "C105875"
 			(at 276.86 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -43178,7 +43279,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MCU_ST_STM32C0:STM32C011F4Px")
+		(lib_id "MCU_ST_STM32C0:STM32C011F6Px")
 		(at 334.01 365.76 0)
 		(unit 1)
 		(body_style 1)
@@ -43200,7 +43301,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32C011F4Px"
+		(property "Value" "STM32C011F6Px"
 			(at 336.1533 342.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43223,7 +43324,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32c011f4.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e6b5cb3ef5570f36d4dc81f93853876f.pdf?productCode=C5456198"
 			(at 334.01 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -43234,7 +43335,7 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 16KB flash, 6KB RAM, 48 MHz, 2.0-3.6V, 18 GPIO, TSSOP20"
+		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 6KB RAM, 48 MHz, 2.0-3.6V, 18 GPIO, TSSOP20"
 			(at 334.01 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -43245,7 +43346,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C7373263"
+		(property "LCSC#" "C5456198"
 			(at 334.01 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -43256,11 +43357,29 @@
 				)
 			)
 		)
-		(property "cost" "1.0653"
+		(property "cost" "1.5197"
 			(at 334.01 365.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ST"
+			(at 334.01 365.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "STM32C011F6P6"
+			(at 334.01 365.76 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -45201,7 +45320,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96a1158cde42a73ba2b4b0c38170d315.pdf?productCode=C2845390"
 			(at 273.05 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -45217,6 +45336,42 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2845390"
+			(at 273.05 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HCTL"
+			(at 273.05 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "HC-1.25-4PLT"
+			(at 273.05 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.0918"
+			(at 273.05 128.27 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46106,7 +46261,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f0135aa4724777ffc1aab3f617d0ca90.pdf?productCode=C2923260"
 			(at 34.29 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -46139,7 +46294,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 34.29 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -46150,7 +46305,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "KF2EDGSR-3.5-2*2P"
 			(at 34.29 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -46161,11 +46316,20 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.5863"
 			(at 34.29 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2923260"
+			(at 34.29 190.5 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46510,7 +46674,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c97166a9fa81fc94cb289f4b496e4403.pdf?productCode=C124375"
 			(at 271.78 190.246 0)
 			(hide yes)
 			(show_name no)
@@ -46543,7 +46707,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Ckmtw"
 			(at 271.78 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -46554,7 +46718,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "B-2100S02P-A110"
 			(at 271.78 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -46565,11 +46729,29 @@
 				)
 			)
 		)
-		(property "cost" ""
+		(property "cost" "0.0275"
 			(at 271.78 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C124375"
+			(at 271.78 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly note" "DNP. C124375 is the two-pin fan header only. Select the fan separately."
+			(at 271.78 190.5 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -47643,7 +47825,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -47676,7 +47858,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -47687,7 +47869,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -47698,7 +47880,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -47709,7 +47891,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 52.07 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -48379,7 +48561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/96dc633700d86f8cae045018479f71b7.pdf?productCode=C7467044"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -48412,7 +48594,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FOJAN"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -48423,7 +48605,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL31A106KBHNNNE"
+		(property "Part Number" "FCC1206X106K500HT"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -48434,7 +48616,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0719"
+		(property "cost" "0.0665"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -48445,7 +48627,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C13585"
+		(property "LCSC#" "C7467044"
 			(at 110.49 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -49312,6 +49494,15 @@
 			)
 		)
 		(property "cost" "0.3432"
+			(at 439.42 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cable" "W5 / C2857546 / Power FFC A, pin 1 to 50 / backplane J3"
 			(at 439.42 38.1 0)
 			(hide yes)
 			(effects
@@ -50210,7 +50401,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
+		(property "Manufacturer" "cjiang"
 			(at 110.49 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -50631,7 +50822,7 @@
 				)
 			)
 		)
-		(property "Value" "10A"
+		(property "Value" "7A"
 			(at 52.07 185.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50652,7 +50843,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/73904579fd0e8ff82c89a7d3f737acbc.pdf?productCode=C136352"
 			(at 52.07 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -50663,7 +50854,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "7 A fast fuse, 32 VDC. J6 is rated 8.5 A per contact."
 			(at 52.07 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -50696,7 +50887,7 @@
 				)
 			)
 		)
-		(property "Part Number" "JFC1206-2100FS"
+		(property "Part Number" "JFC1206-1700FS"
 			(at 52.07 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -50707,7 +50898,7 @@
 				)
 			)
 		)
-		(property "cost" "0.065"
+		(property "cost" "0.0733"
 			(at 52.07 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -50718,7 +50909,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C136354"
+		(property "LCSC#" "C136352"
 			(at 52.07 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -51059,7 +51250,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "Blue"
 			(at 282.8925 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51080,7 +51271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/7308af3903789f66a7917440a4fc6f55.pdf?productCode=C7496819"
 			(at 284.48 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -51091,7 +51282,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "Blue indicator, 0603"
 			(at 284.48 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -51113,7 +51304,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XINGLIGHT"
+		(property "Manufacturer" "TUOZHAN"
 			(at 284.48 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -51124,7 +51315,7 @@
 				)
 			)
 		)
-		(property "Part Number" "XL-1608UBC-04"
+		(property "Part Number" "F.0603.00026/P2-0603B1TS2-06T-001"
 			(at 284.48 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -51135,7 +51326,7 @@
 				)
 			)
 		)
-		(property "cost" "0.004"
+		(property "cost" "0.0044"
 			(at 284.48 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -51146,7 +51337,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C965807"
+		(property "LCSC#" "C7496819"
 			(at 284.48 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -52955,6 +53146,15 @@
 				)
 			)
 		)
+		(property "Cable" "W4 / C2857761 / Signal FFC B, pin 1 to 1 / backplane J7"
+			(at 548.64 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "11"
 			(uuid "44ff1dd1-816a-4cb1-9b3e-28b1179ebb52")
 		)
@@ -53201,7 +53401,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "cjiang (Changjiang Microelectronics)"
+		(property "Manufacturer" "cjiang"
 			(at 110.49 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -53407,7 +53607,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "330"
 			(at 275.336 47.752 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53429,7 +53629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C105875"
 			(at 276.86 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -53473,7 +53673,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0402FR-071KL"
+		(property "Part Number" "RC0402FR-07330RL"
 			(at 276.86 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -53484,7 +53684,7 @@
 				)
 			)
 		)
-		(property "cost" "0.0007"
+		(property "cost" "0.0009"
 			(at 276.86 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -53495,7 +53695,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C106235"
+		(property "LCSC#" "C105875"
 			(at 276.86 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -53827,6 +54027,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "22-23C/R6GHBHW-C01/2C"
+			(at 281.94 87.63 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55558,6 +55767,397 @@
 		)
 		(uuid "f1639e8c-6a23-4982-8961-750acec84238")
 	)
+	(wire
+		(pts
+			(xy 146.05 35.56) (xy 146.05 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c08be13e-cd39-46d0-8814-81443935edd4")
+	)
+	(wire
+		(pts
+			(xy 146.05 49.53) (xy 163.83 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce9fb5c9-d694-4eac-ae2c-ee0715eb440c")
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 146.05 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f18c1328-51e3-492c-b93a-dfc9cdebc636")
+		(property "Reference" "#PWR0089"
+			(at 146.05 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V_ZYNQ"
+			(at 146.05 31.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "398a060d-6f9f-4d72-9ab3-e1575d3328fd")
+		)
+		(instances
+			(project "Modular MiYR interface"
+				(path "/c85ff217-5dc4-4c72-844d-7c2867226f4d"
+					(reference "#PWR0089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text_box "Z-turn V2   /   7020 required for all I/O\nBank 13 carries L_48, L_49 and R_40 to R_49.\nOn a 7010 these twelve lines are unavailable."
+		(exclude_from_sim no)
+		(at 232 26 0) (size 53.34 11.43)
+		(margins 1.27 1.27 1.27 1.27)
+		(stroke (width 0) (type solid)) (fill (type none))
+		(effects (font (size 1.08 1.08)) (justify left top))
+		(uuid "443a08d8-3628-4339-94b8-fbdb7b4b6975")
+	)
+	(text_box "U5 firmware controls supply order. Check the rails before enabling the bucks.\nUse the Z-turn 7020 build for full I/O."
+		(exclude_from_sim no)
+		(at 295.91 313.69 0) (size 99.06 8.89)
+		(margins 1.27 1.27 1.27 1.27)
+		(stroke (width 0) (type solid)) (fill (type none))
+		(effects (font (size 1.12 1.12)) (justify left top))
+		(uuid "83cd4dc9-54b0-4fa5-812a-852d6ac81ba0")
+	)
+	(text_box "FFC harness	 50 ways, 0.5 mm pitch, 150 mm\nSignals   J1 to J4 use opposite contacts (B). Pin 1 goes to pin 1.\nPower	 J5 uses same-side contacts (A). Pin 1 goes to pin 50.\nCheck continuity with power OFF. Reversing J5 shorts supply rails.\nMate J1 / J2 / J3 / J4 / J5 to backplane J4 / J6 / J5 / J7 / J3."
+		(exclude_from_sim no)
+		(at 458.47 337.82 0) (size 119.38 30.48)
+		(margins 1.27 1.27 1.27 1.27)
+		(stroke (width 0) (type solid)) (fill (type none))
+		(effects (font (size 1.27 1.27)) (justify left top))
+		(uuid "24407d31-6023-4748-95b4-94d6fdb1d6f5")
+	)
+	(symbol (lib_id "board_parts:BOM_Accessory") (at 467.36 353.06 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
+  (uuid "d951ddb6-e861-4c31-a993-1e1054166e7e")
+  (property "Reference" "W1" (at 467.36 353.06 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "Signal FFC B, pin 1 to 1" (at 472.44 353.06 0) (effects (font (size 1.27 1.27)) (justify left)))
+  (property "Footprint" "" (at 467.36 353.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/2b0a982612c306f268db21f5e61867ea.pdf?productCode=C2857761" (at 467.36 353.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "LCSC#" "C2857761"
+			(at 467.36 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JUSHUO"
+			(at 467.36 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JS05B-50P-150-4-8"
+			(at 467.36 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.1712"
+			(at 467.36 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "J1 to backplane J4, 50 ways, 0.5 mm pitch, 150 mm"
+			(at 467.36 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances (project "Modular MiYR interface" (path "/c85ff217-5dc4-4c72-844d-7c2867226f4d" (reference "W1") (unit 1))))
+ )
+	(symbol (lib_id "board_parts:BOM_Accessory") (at 467.36 358.14 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
+  (uuid "6b03b141-4774-47f5-bbe0-836fb7339ec9")
+  (property "Reference" "W2" (at 467.36 358.14 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "Signal FFC B, pin 1 to 1" (at 472.44 358.14 0) (effects (font (size 1.27 1.27)) (justify left)))
+  (property "Footprint" "" (at 467.36 358.14 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/2b0a982612c306f268db21f5e61867ea.pdf?productCode=C2857761" (at 467.36 358.14 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "LCSC#" "C2857761"
+			(at 467.36 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JUSHUO"
+			(at 467.36 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JS05B-50P-150-4-8"
+			(at 467.36 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.1712"
+			(at 467.36 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "J2 to backplane J6, 50 ways, 0.5 mm pitch, 150 mm"
+			(at 467.36 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances (project "Modular MiYR interface" (path "/c85ff217-5dc4-4c72-844d-7c2867226f4d" (reference "W2") (unit 1))))
+ )
+	(symbol (lib_id "board_parts:BOM_Accessory") (at 467.36 363.22 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
+  (uuid "8ac36c8b-a2d8-4e39-89ca-d0139a072456")
+  (property "Reference" "W3" (at 467.36 363.22 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "Signal FFC B, pin 1 to 1" (at 472.44 363.22 0) (effects (font (size 1.27 1.27)) (justify left)))
+  (property "Footprint" "" (at 467.36 363.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/2b0a982612c306f268db21f5e61867ea.pdf?productCode=C2857761" (at 467.36 363.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "LCSC#" "C2857761"
+			(at 467.36 363.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JUSHUO"
+			(at 467.36 363.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JS05B-50P-150-4-8"
+			(at 467.36 363.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.1712"
+			(at 467.36 363.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "J3 to backplane J5, 50 ways, 0.5 mm pitch, 150 mm"
+			(at 467.36 363.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances (project "Modular MiYR interface" (path "/c85ff217-5dc4-4c72-844d-7c2867226f4d" (reference "W3") (unit 1))))
+ )
+	(symbol (lib_id "board_parts:BOM_Accessory") (at 520.7 353.06 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
+  (uuid "d88dcc29-145c-4865-b14b-d7df27d79f56")
+  (property "Reference" "W4" (at 520.7 353.06 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "Signal FFC B, pin 1 to 1" (at 525.78 353.06 0) (effects (font (size 1.27 1.27)) (justify left)))
+  (property "Footprint" "" (at 520.7 353.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/2b0a982612c306f268db21f5e61867ea.pdf?productCode=C2857761" (at 520.7 353.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "LCSC#" "C2857761"
+			(at 520.7 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JUSHUO"
+			(at 520.7 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JS05B-50P-150-4-8"
+			(at 520.7 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.1712"
+			(at 520.7 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "J4 to backplane J7, 50 ways, 0.5 mm pitch, 150 mm"
+			(at 520.7 353.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances (project "Modular MiYR interface" (path "/c85ff217-5dc4-4c72-844d-7c2867226f4d" (reference "W4") (unit 1))))
+ )
+	(symbol (lib_id "board_parts:BOM_Accessory") (at 520.7 358.14 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board no) (in_pos_files no) (dnp no)
+  (uuid "eb520dad-30ca-4ae3-8792-e531231491cd")
+  (property "Reference" "W5" (at 520.7 358.14 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "Power FFC A, pin 1 to 50" (at 525.78 358.14 0) (effects (font (size 1.27 1.27)) (justify left)))
+  (property "Footprint" "" (at 520.7 358.14 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/217a3ce8f6390f83d52468294f1f922a.pdf?productCode=C2857546" (at 520.7 358.14 0) (hide yes) (effects (font (size 1.27 1.27))))
+  (property "LCSC#" "C2857546"
+			(at 520.7 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JUSHUO"
+			(at 520.7 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part number" "JS05A-50P-150-4-8"
+			(at 520.7 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "cost" "0.1753"
+			(at 520.7 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "J5 to backplane J3, 50 ways, 0.5 mm pitch, 150 mm"
+			(at 520.7 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances (project "Modular MiYR interface" (path "/c85ff217-5dc4-4c72-844d-7c2867226f4d" (reference "W5") (unit 1))))
+ )
 	(sheet_instances
 		(path "/"
 			(page "1")
